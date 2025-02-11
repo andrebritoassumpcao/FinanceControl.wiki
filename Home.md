@@ -108,4 +108,4 @@ Transaction registration and lookup.
 Financial dashboard (individual and consolidated balances).
 
 # Class diagram
-![class diagram about FinanceControl](https://onedrive.live.com/?cid=6A814DD2C4111507&id=6A814DD2C4111507%21109&parId=root&o=OneUp)
+![class diagram about FinanceControl](https://1drv.ms/i/s!AgcVEcTSTYFqbZMitvavOegE2Zs?e=f3SQn3)
