@@ -108,4 +108,4 @@ Transaction registration and lookup.
 Financial dashboard (individual and consolidated balances).
 
 # Class diagram
-![class diagram about FinanceControl](https://1drv.ms/i/s!AgcVEcTSTYFqbZMitvavOegE2Zs?e=f3SQn3)
+![class diagram about FinanceControl](https://dsm01pap004files.storage.live.com/y4mr8B7lrskDW8mTGBEuw-SywRVvXBceSovx_yaB0sUifVxhDEqnHveNYeH0p6_ENChdWyBeiwPc6HaO7ktezE63XmSv45pZFJxVKZGsmOPJCM7d4YRsh6mXKbX9fFLcb4RoF8J-0awXVuRTAVrkoAxKfbLI29_imhe8FkVbF3SsdhM0KN9ET8CZ7kMNPqmMd5UMT8zVkT0dGUBdWyhAgBRNvR4IK4MaDyAVaoZ8l2fjts?encodeFailures=1&width=1911&height=629)
